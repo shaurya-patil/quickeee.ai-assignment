@@ -1,0 +1,1 @@
+"# quickeee.ai-assignment" 
