@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Basic Cotton T-Shirt",
+    "price": "₹1,290",
+    "image_url": "https://static.zara.net/photos///2024/V/0/1/p/0722/300/250/2/w/563/0722300250_1_1_1.jpg",
+    "color": "White",
+    "product_url": "https://www.zara.com/in/en/basic-cotton-t-shirt-p00722300.html",
+    "category": "tops",
+    "source": "Zara",
+    "description": "Classic white cotton t-shirt with crew neck"
+  },
+  {
+    "name": "Slim Fit Chinos",
+    "price": "₹2,990",
+    "image_url": "https://static.zara.net/photos///2024/V/0/1/p/6861/300/401/2/w/563/6861300401_1_1_1.jpg",
+    "color": "Navy Blue",
+    "product_url": "https://www.zara.com/in/en/slim-fit-chinos-p06861300.html",
+    "category": "bottoms",
+    "source": "Zara",
+    "description": "Slim fit chinos in navy blue cotton"
+  },
+  {
+    "name": "Striped Cotton T-Shirt",
+    "price": "₹799",
+    "image_url": "https://www2.hm.com/content/dam/hm/men/t-shirts/striped-tshirt.jpg",
+    "color": "Blue/White Stripe",
+    "product_url": "https://www2.hm.com/en_in/productpage.0970819001.html",
+    "category": "tops",
+    "source": "H&M",
+    "description": "Striped cotton t-shirt with round neck"
+  },
+  {
+    "name": "Relaxed Fit Linen Trousers",
+    "price": "₹1,999",
+    "image_url": "https://www2.hm.com/content/dam/hm/men/trousers/linen-trousers.jpg",
+    "color": "Beige",
+    "product_url": "https://www2.hm.com/en_in/productpage.0970819002.html",
+    "category": "bottoms",
+    "source": "H&M",
+    "description": "Relaxed fit linen trousers perfect for summer"
+  },
+  {
+    "name": "Graphic Print T-Shirt",
+    "price": "₹1,590",
+    "image_url": "https://static.zara.net/photos///2024/V/0/1/p/0722/301/800/2/w/563/0722301800_1_1_1.jpg",
+    "color": "Black",
+    "product_url": "https://www.zara.com/in/en/graphic-print-t-shirt-p00722301.html",
+    "category": "tops",
+    "source": "Zara",
+    "description": "Black t-shirt with artistic graphic print"
+  },
+  {
+    "name": "Cargo Trousers",
+    "price": "₹3,290",
+    "image_url": "https://static.zara.net/photos///2024/V/0/1/p/6862/300/505/2/w/563/6862300505_1_1_1.jpg",
+    "color": "Khaki",
+    "product_url": "https://www.zara.com/in/en/cargo-trousers-p06862300.html",
+    "category": "bottoms",
+    "source": "Zara",
+    "description": "Utility cargo trousers with multiple pockets"
+  },
+  {
+    "name": "V-Neck Cotton T-Shirt",
+    "price": "₹699",
+    "image_url": "https://www2.hm.com/content/dam/hm/men/t-shirts/vneck-tshirt.jpg",
+    "color": "Grey",
+    "product_url": "https://www2.hm.com/en_in/productpage.0970819003.html",
+    "category": "tops",
+    "source": "H&M",
+    "description": "Classic grey v-neck cotton t-shirt"
+  },
+  {
+    "name": "Slim Fit Joggers",
+    "price": "₹1,499",
+    "image_url": "https://www2.hm.com/content/dam/hm/men/trousers/joggers.jpg",
+    "color": "Black",
+    "product_url": "https://www2.hm.com/en_in/productpage.0970819004.html",
+    "category": "bottoms",
+    "source": "H&M",
+    "description": "Comfortable slim fit joggers with elastic waist"
+  },
+  {
+    "name": "Polo Shirt",
+    "price": "₹1,990",
+    "image_url": "https://static.zara.net/photos///2024/V/0/1/p/0722/302/400/2/w/563/0722302400_1_1_1.jpg",
+    "color": "Navy",
+    "product_url": "https://www.zara.com/in/en/polo-shirt-p00722302.html",
+    "category": "tops",
+    "source": "Zara",
+    "description": "Classic navy polo shirt with button placket"
+  },
+  {
+    "name": "Straight Fit Jeans",
+    "price": "₹2,499",
+    "image_url": "https://www2.hm.com/content/dam/hm/men/trousers/jeans.jpg",
+    "color": "Dark Denim",
+    "product_url": "https://www2.hm.com/en_in/productpage.0970819005.html",
+    "category": "bottoms",
+    "source": "H&M",
+    "description": "Classic straight fit jeans in dark denim wash"
+  }
+]

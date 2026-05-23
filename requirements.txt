@@ -1,0 +1,28 @@
+# Scraping
+playwright==1.45.0
+playwright-stealth==2.0.3
+
+# RAG and Embeddings
+langchain
+langchain-groq
+langchain-community
+langchain-chroma
+chromadb
+sentence-transformers
+
+# LLM
+groq
+
+# API
+fastapi==0.136.1
+uvicorn
+
+# HTTP Client
+httpx
+
+# Utilities
+python-dotenv
+Pillow
+
+# Retry Logic
+tenacity==8.2.3
